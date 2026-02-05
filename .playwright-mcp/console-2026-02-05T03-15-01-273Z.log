@@ -1,0 +1,20 @@
+[    2909ms] [WARNING] Statsig is not ready to log exposures, will retry in 1 seconds @ https://www.figma.com/webpack-artifacts/assets/vendor-core-53722baddd405c5b.min.js.br:57
+[    2674ms] [ERROR] [Livegraph] Error(s) in view: status: errors StatsigTeamsOrderView {"currentOrgId":null} ["Err: currentUser, code nonNullableResult: undefined"] @ https://www.figma.com/webpack-artifacts/assets/vendor-core-53722baddd405c5b.min.js.br:57
+[    2675ms] [ERROR] [Livegraph] Error(s) in view: status: errors UserWithTeams {} ["Err: currentUser, code nonNullableResult: undefined"] @ https://www.figma.com/webpack-artifacts/assets/vendor-core-53722baddd405c5b.min.js.br:57
+[    2680ms] [ERROR] Error fetching plan user: [Object] @ https://www.figma.com/webpack-artifacts/assets/vendor-core-53722baddd405c5b.min.js.br:57
+[    4491ms] [ERROR] [Livegraph] Error(s) in view: status: errors PressureTestAiMeterUsageView {} ["Err: currentUser, code nonNullableResult: undefined"] @ https://www.figma.com/webpack-artifacts/assets/vendor-core-53722baddd405c5b.min.js.br:57
+[    4671ms] [ERROR] [Livegraph] Error(s) in view: status: errors UserForRcs {} ["Err: currentUser, code nonNullableResult: undefined"] @ https://www.figma.com/webpack-artifacts/assets/vendor-core-53722baddd405c5b.min.js.br:57
+[    4674ms] [ERROR] [Livegraph] Error(s) in view: status: errors PressureTestAiMeterUsageView {} ["Err: currentUser, code nonNullableResult: undefined"] @ https://www.figma.com/webpack-artifacts/assets/vendor-core-53722baddd405c5b.min.js.br:57
+[    4675ms] [ERROR] [Livegraph] Error(s) in view: status: errors NotificationExperimentInfoView {"cacheNonce":"49ee750a-b488-43e8-9d47-1aaf187c34e3"} ["Err: currentUser, code nonNullableResult: undefined"] @ https://www.figma.com/webpack-artifacts/assets/vendor-core-53722baddd405c5b.min.js.br:57
+[    4676ms] [ERROR] [Livegraph] Error(s) in view: status: errors UserPreferences {} ["Err: currentUser, code nonNullableResult: undefined"] @ https://www.figma.com/webpack-artifacts/assets/vendor-core-53722baddd405c5b.min.js.br:57
+[    5591ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://static.figma.com/fullscreen/4662137d7215fbe99b08732d66be1e3458204c1b/fullscreen-wasm/compiled_wasm.js.br:1
+[    5690ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://static.figma.com/fullscreen/4662137d7215fbe99b08732d66be1e3458204c1b/fullscreen-wasm/compiled_wasm.js.br:1
+[    6197ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/folders/3676753:0
+[    6280ms] [ERROR] [Livegraph] Error(s) in view: status: errors InstalledPlugins {"orgId":null} ["Err: currentUser, code nonNullableResult: undefined"] @ https://www.figma.com/webpack-artifacts/assets/vendor-core-53722baddd405c5b.min.js.br:57
+[    6454ms] E: XHR for "/api/folders/3676753" failed with status 401
+    at C (https://www.figma.com/webpack-artifacts/assets/813-f3e1b58acf1871c5.min.js.br:1611:13697)
+    at async Object.P [as get] (https://www.figma.com/webpack-artifacts/assets/813-f3e1b58acf1871c5.min.js.br:1611:14080)
+    at async https://www.figma.com/webpack-artifacts/assets/813-f3e1b58acf1871c5.min.js.br:1408:144909
+    at async g.validate (https://www.figma.com/webpack-artifacts/assets/figma_app_beta-4c2e5f7a8ae0934c.min.js.br:422:1542531)
+    at async m.fetchObject (https://www.figma.com/webpack-artifacts/assets/813-f3e1b58acf1871c5.min.js.br:882:213085)
+    at async g (https://www.figma.com/webpack-artifacts/assets/813-f3e1b58acf1871c5.min.js.br:882:193506)
